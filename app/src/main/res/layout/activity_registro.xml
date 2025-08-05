@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:gravity="center"
+    android:background="#FFFFFF">
+
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginBottom="32dp"
+        android:src="@drawable/que"
+        android:contentDescription="@string/app_name" />
+
+
+
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/registro_titulo"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"
+        android:textColor="@color/black" />
+
+    <!-- Nombre -->
+    <EditText
+        android:id="@+id/etNombre"
+        android:hint="@string/nombre_hint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPersonName"
+        android:importantForAutofill="yes"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/input_background"
+        android:padding="12dp" />
+
+    <!-- Apellidos -->
+    <EditText
+        android:id="@+id/etApellidos"
+        android:hint="@string/apellidos_hint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPersonName"
+        android:importantForAutofill="yes"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/input_background"
+        android:padding="12dp" />
+
+    <!-- Domicilio -->
+    <EditText
+        android:id="@+id/etDomicilio"
+        android:hint="@string/domicilio_hint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPostalAddress"
+        android:importantForAutofill="yes"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/input_background"
+        android:padding="12dp" />
+
+    <!-- Teléfono -->
+    <EditText
+        android:id="@+id/etTelefono"
+        android:hint="@string/telefono_hint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="phone"
+        android:importantForAutofill="yes"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/input_background"
+        android:padding="12dp" />
+
+    <!-- Correo electrónico -->
+    <EditText
+        android:id="@+id/etCorreo"
+        android:hint="@string/correo_hint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textEmailAddress"
+        android:importantForAutofill="yes"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/input_background"
+        android:padding="12dp" />
+
+    <!-- Contraseña -->
+    <EditText
+        android:id="@+id/etPassword"
+        android:hint="@string/password_hint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPassword"
+        android:importantForAutofill="yes"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/input_background"
+        android:padding="12dp" />
+
+    <!-- Botón de registro -->
+    <Button
+        android:id="@+id/btnRegistrar"
+        android:text="@string/registrar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/primary_text"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="24dp"
+        android:paddingHorizontal="16dp" />
+    <!-- Botón Volver -->
+    <Button
+        android:id="@+id/btnVolver"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Volver al Inicio de Sesión"
+        android:backgroundTint="@color/primary_text"
+        android:textColor="@android:color/white"
+        android:padding="16dp" />
+
+</LinearLayout>

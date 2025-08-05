@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores básicos -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores de Material Design -->
+    <color name="teal_700">#00695C</color>
+    <color name="teal_200">#80CBC4</color>
+
+    <!-- Colores principales -->
+    <color name="primary_color">#6200EE</color> <!-- Color principal -->
+    <color name="primary_dark">#4F46E5</color>
+    <color name="accent_color">#EC4899</color>
+
+    <!-- Colores de fondo -->
+    <color name="background_color">#F5F5F5</color> <!-- Fondo de la pantalla -->
+    <color name="card_background">#FFFFFF</color>  <!-- Fondo de las tarjetas -->
+
+    <!-- Colores de texto -->
+    <color name="primary_text">#1E293B</color>    <!-- Texto principal -->
+    <color name="secondary_text">#64748B</color>  <!-- Texto secundario -->
+
+    <!-- Estados -->
+    <color name="success">#10B981</color>         <!-- Éxito -->
+    <color name="error">#EF4444</color>           <!-- Error -->
+    <color name="warning">#F59E0B</color>         <!-- Advertencia -->
+
+    <!-- Botones -->
+    <color name="button_success">#FFC107</color>  <!-- Color del botón "Agregar Producto" -->
+</resources>

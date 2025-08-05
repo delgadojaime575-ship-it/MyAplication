@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="32dp"
+    android:gravity="center"
+    android:background="#5D5A5AFF">
+
+    <!-- Imagen principal -->
+    <ImageView
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:src="@drawable/icon_account_circle"
+        android:contentDescription="@string/descripcion_imagen" />
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="185dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginBottom="24dp"
+        android:text="@string/iniciar_sesion"
+        android:textColor="@color/black"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <!-- Campo de usuario -->
+    <EditText
+        android:id="@+id/etUsername"
+        android:hint="@string/usuario_hint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/input_background"
+        android:padding="12dp"
+        android:inputType="text"
+        android:importantForAutofill="yes"
+        android:layout_marginTop="8dp" />
+
+    <!-- Campo de contraseña -->
+    <EditText
+        android:id="@+id/etPassword"
+        android:hint="@string/contraseña_hint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/input_background"
+        android:padding="12dp"
+        android:inputType="textPassword"
+        android:importantForAutofill="yes"
+        android:layout_marginTop="16dp" />
+
+    <!-- Botón de inicio de sesión -->
+    <Button
+        android:id="@+id/btnLogin"
+        android:text="@string/entrar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/teal_700"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="24dp"
+        android:paddingHorizontal="16dp" />
+
+    <!-- Botones de redes sociales -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:gravity="center">
+
+        <ImageView
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_margin="16dp"
+            android:id="@+id/facebook_btn"
+            android:src="@drawable/fac"
+            android:contentDescription="@string/facebook" />
+
+        <ImageView
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_margin="16dp"
+            android:id="@+id/instagram_btn"
+            android:src="@drawable/ins"
+            android:contentDescription="@string/instagram" />
+
+        <ImageView
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_margin="16dp"
+            android:id="@+id/gmail_btn"
+            android:src="@drawable/gm"
+            android:contentDescription="@string/gmail" />
+    </LinearLayout>
+
+</LinearLayout>

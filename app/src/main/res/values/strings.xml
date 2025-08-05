@@ -1,0 +1,51 @@
+<resources>
+    <!-- Nombre de la aplicación -->
+    <string name="app_name">Mi Aplicación</string>
+
+    <!-- Títulos y subtítulos -->
+    <string name="login_title">Bienvenido al Admin </string>
+    <string name="login_subtitle">Inicia sesión para continuar</string>
+    <string name="login">Inicia sesión para continuar como admin</string>
+    <string name="registro_titulo">Registro de Usuario</string>
+
+    <!-- Botones -->
+    <string name="iniciar_sesion">Iniciar Sesión</string>
+    <string name="entrar">Entrar</string>
+    <string name="registrar">Registrar</string>
+    <string name="btn_login">Iniciar Sesión</string>
+
+    <!-- Placeholders para campos de texto -->
+    <string name="usuario_hint">Usuario</string>
+    <string name="contraseña_hint">Contraseña</string>
+    <string name="nombre_hint">Nombre</string>
+    <string name="apellidos_hint">Apellidos</string>
+    <string name="domicilio_hint">Domicilio</string>
+    <string name="telefono_hint">Teléfono</string>
+    <string name="correo_hint">Correo Electrónico</string>
+    <string name="password_hint">Contraseña</string>
+
+    <!-- Etiquetas de campos de entrada -->
+    <string name="label_email">Correo Electrónico</string>
+    <string name="label_password">Contraseña</string>
+
+    <!-- Mensajes generales -->
+    <string name="forgot_password">¿Aun no tienes una cuenta?</string>
+    <string name="link_register">Regístrate</string>
+
+    <!-- Descripciones de imágenes (contentDescription) -->
+    <string name="descripcion_imagen">Icono de cuenta de usuario</string>
+    <string name="facebook">Botón de Facebook</string>
+    <string name="instagram">Botón de Instagram</string>
+    <string name="gmail">Botón de Gmail</string>
+    <string name="add_product">Botón de Editar</string>
+    <string name="stock_hint">Stock</string>
+    <string name="precio_hint">Precio</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="delete">Eliminar</string>
+    <string name="edit">Editar</string>
+
+    <string name="hint_nombre">Nombre</string>
+
+
+</resources>
